@@ -30,6 +30,9 @@ rels:
     - tag/interpreters
     - tag/languages
   websites:
+    - title: GitHub
+      href: https://github.com/sebin-gg/slowlang
+      kind: other
     - title: Esolangs wiki
       href: https://esolangs.org/wiki/SlowLang
       kind: other
