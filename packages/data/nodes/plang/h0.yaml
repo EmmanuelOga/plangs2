@@ -1,0 +1,20 @@
+name: H0
+shortDesc: Native programming language designed for AI agents, with compact positional source notation.
+description: Experimental open-source language whose primary reader and writer is intended to be an AI agent. Its Tape notation uses one physical line per function, positional registers, prefix operations and compact Hangul instruction glyphs, with an ASCII spelling available. Hangul denotes instructions rather than Korean natural-language programming. The self-hosted compiler produces native Windows x64 PE and Linux x64 ELF executables. Compact source size does not establish lower total agent cost or better model accuracy.
+keywords:
+  - human-zero
+  - ai-agents
+extGithubPath: h0lang/h0
+extHomeURL: https://h0lang.com/
+extensions:
+  - .h0
+rels:
+  licenses:
+    - lic/apache
+  paradigms:
+    - para/compiled
+    - para/imperative
+  platforms:
+    - plat/linux
+    - plat/windows
+    - plat/x86-64
